@@ -1,0 +1,44 @@
+/* General styling for the main content block - applies to all pages */
+.main-content {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+/* New styles for the Profile Page specifically */
+.profile-page h2 {
+    text-align: center;
+    color: #004d99;
+    margin-bottom: 2rem;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #004d99;
+}
+
+.profile-details h3,
+.profile-hobbies h3 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+.profile-hobbies ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
